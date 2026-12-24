@@ -30,27 +30,3 @@ h3, .entry strong { color: var(--accent); }
 .entry em { color: #9ee8bf; }
 body.overlay main { padding: 12px; }
 @media (max-width: 600px) { main, body.overlay main { padding: 8px; } .columns { grid-template-columns: 1fr; gap: 10px; } #letters span { min-width: 31px; height: 43px; font-size: 20px; } header { font-size: 16px; padding: 12px; } #status { font-size: 11px; } }
-
-
-/* Compact stream overlay (recommended browser source: 640 × 360). */
-body.overlay main { width: 100%; max-width: 640px; margin: 0 auto; padding: 6px; }
-body.overlay header { padding: 6px 10px; border-radius: 9px; gap: 8px; font-size: 15px; }
-body.overlay #status { font-size: 10px; line-height: 1.15; }
-body.overlay #game { display: grid; grid-template-columns: auto minmax(0,1fr); align-items: center; gap: 5px; margin-top: 5px; }
-body.overlay #round, body.overlay #category, body.overlay #info { display: block; margin: 0; padding: 5px 8px; border-radius: 7px; max-width: none; font-size: 11px; line-height: 1.3; }
-body.overlay #round { letter-spacing: .7px; white-space: nowrap; }
-body.overlay #category { text-align: left; }
-body.overlay #letters, body.overlay #info, body.overlay #winner, body.overlay .columns { grid-column: 1 / -1; }
-body.overlay #letters { gap: 4px; margin: 2px 0; }
-body.overlay #letters span { min-width: 31px; height: 38px; padding: 0 5px; font-size: 22px; border-radius: 6px; border-bottom-width: 2px; }
-body.overlay #info { text-align: center; font-size: 11px; }
-body.overlay #winner { margin: 0; padding: 6px 9px; font-size: 16px; }
-body.overlay .columns { margin: 0; gap: 5px; grid-template-columns: minmax(0, 3fr) minmax(0,2fr); }
-body.overlay .columns>div { min-height: 0; padding: 6px 8px; border-radius: 8px; }
-body.overlay h3 { margin: 0 0 4px; font-size: 11px; line-height: 1.25; }
-body.overlay .entry { padding: 3px 0; gap: 5px; font-size: 11px; line-height: 1.3; min-width: 0; }
-body.overlay .entry strong, body.overlay .entry span, body.overlay .entry em { min-width: 0; white-space: nowrap; text-overflow: ellipsis; overflow: hidden; }
-body.overlay .entry strong { flex: 0 1 43%; }
-body.overlay .entry span, body.overlay .entry em { text-align: right; }
-body.overlay #feed .entry:nth-child(n+4), body.overlay #leaders .entry:nth-child(n+4) { display: none; }
-@media (max-width: 360px) { body.overlay header { font-size: 13px; } body.overlay #letters span { min-width: 25px; height: 32px; font-size: 18px; } body.overlay .columns { grid-template-columns: minmax(0, 1fr) minmax(0,1fr); } }
