@@ -71,3 +71,23 @@ body.overlay #game:not(:has(#winner:not([hidden]))) {
   }
   body.overlay #letters span { min-width: 38px; height: 49px; font-size: 25px; padding: 0 6px; }
 }
+
+
+/* Narrower attempt list; preserve winner panel width and word-row space. */
+body.overlay #game {
+  grid-template-columns: minmax(0,1fr) minmax(0,44%) minmax(0,33%) minmax(0,1fr);
+  grid-template-areas: "letters letters letters letters" "info info info info" "winner winner winner winner" ". feed leaders .";
+}
+body.overlay #game:not(:has(#winner:not([hidden]))) {
+  grid-template-areas: "letters letters letters letters" "info info info info" ". feed leaders .";
+}
+body.overlay #feed .entry:nth-child(n+6), body.overlay #leaders .entry:nth-child(n+6) { display: none; }
+@media (max-width: 600px) {
+  body.overlay #game {
+    grid-template-columns: minmax(0,1fr);
+    grid-template-areas: "letters" "info" "winner" "feed" "leaders";
+  }
+  body.overlay #game:not(:has(#winner:not([hidden]))) {
+    grid-template-areas: "letters" "info" "feed" "leaders";
+  }
+}
